@@ -1,6 +1,6 @@
 # New member
 
-On arrival at the department, the following workflow happens:
+When there is a new member of the department, the following happens:
 
 1. New member automatically receives an email welcoming them to the scheme with an explanation of the scheme and a link to opt-out via their Raven account.
 2. Until they opt-out, the member appears in the list of "seeking mentee" people.
